@@ -22,7 +22,7 @@ export const initiatives = [
   },
   {
     title: "Compete",
-    detail: "CaseCon invites students to work through real-world business scenarios and present strategic recommendations.",
+    detail: "Case competitions invite students to work through real-world business scenarios and present strategic recommendations.",
     action: "See CaseCon",
     to: "/events#casecon",
   },
@@ -99,8 +99,8 @@ export const teamPortraits: Record<string, string> = {
   'Anton Park': "/images/team/anton-park.webp",
   'Xinyi Ren': "/images/team/xinyi-ren.webp",
   'Vivian Bai': "/images/team/vivian-bai.webp",
-  'Scarlett Hao': "/images/team/scarlett-hao.webp",
-  'Ben Xiao': "/images/team/ben-xiao.webp",
+  'Scarlett Hao': "/images/team/scarlett-hao.png",
+  'Ben Xiao': "/images/team/ben-xiao.png",
   'Areej Dogar': "/images/team/areej-dogar.webp",
   'Japji Sandhu': "/images/team/japji-sandhu.webp",
   'Sanjana Unnikrishnan': "/images/team/sanjana-unnikrishnan.webp",
@@ -126,4 +126,19 @@ export const pressTopics = [
   "Economic developments",
   "Financial trends",
   "Global issues",
+];
+
+export const pressArticles = [
+  {
+    title: "The Dominance of AI Stocks",
+    published: "June 9, 2026",
+    author: "Bhuvi Srimantrao",
+    url: "https://medium.com/@jecmississauga/the-dominance-of-ai-stocks-930618105916",
+  },
+  {
+    title: "The Rise of E-Commerce and its Impact on Global Trade Patterns",
+    published: "June 4, 2026",
+    author: "Parnish Kaur",
+    url: "https://medium.com/@jecmississauga/the-rise-of-e-commerce-and-its-impact-on-global-trade-patterns-c75f6661be78",
+  },
 ];

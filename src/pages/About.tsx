@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import ActionLink from "../components/ActionLink";
 import ImpactBand from "../components/ImpactBand";
 import PageIntro from "../components/PageIntro";
@@ -36,7 +35,6 @@ export default function About() {
       <section className="about-impact-section">
         <div className="page-wrap about-impact-section__intro">
           <div><h2>Our impact</h2><p>JEC Ontario is part of a national network working to advance financial literacy and expand access to opportunity.</p></div>
-          <p className="network-note">JEC Canada’s national network includes 1,000+ members and five nationwide initiatives.</p>
         </div>
         <ImpactBand compact />
       </section>
@@ -47,7 +45,7 @@ export default function About() {
         <div className="about-join__links">
           <ActionLink to="/events">Find an event</ActionLink>
           <ActionLink to="/team">Meet the team</ActionLink>
-          <Link className="inline-link" to="/contact">Ask about getting involved</Link>
+          <ActionLink to="/contact">Get involved</ActionLink>
         </div>
       </section>
     </>

@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import ActionLink from "../components/ActionLink";
-import ImpactBand from "../components/ImpactBand";
 import { events, initiatives } from "../content/site";
 
 export default function Home() {
@@ -10,16 +9,14 @@ export default function Home() {
         <div className="home-hero__image" role="img" aria-label="Toronto skyline with the CN Tower" />
         <div className="home-hero__content page-wrap">
           <div className="home-hero__copy">
-            <h1 id="home-title"><span className="home-hero__title-jec">JEC</span> <em>Ontario</em></h1>
+            <h1 id="home-title"><span className="home-hero__title-jec">JEC</span> <span className="home-hero__ontario">Ontario</span></h1>
             <p className="home-hero__tagline">Equal opportunity through financial literacy.</p>
             <div className="home-hero__actions">
               <Link to="/about#initiatives" className="button button--blue">Explore initiatives</Link>
               <Link to="/events" className="text-link text-link--light">See our events</Link>
             </div>
           </div>
-          <p className="home-hero__location">Ontario, Canada</p>
         </div>
-        <a className="home-hero__scroll" href="#opportunities"><span>Discover JEC Ontario</span><span aria-hidden="true" /></a>
       </section>
 
       <section className="opportunity-section" id="opportunities">
@@ -39,11 +36,10 @@ export default function Home() {
       </section>
 
       <section className="home-impact-section">
-        <div className="page-wrap home-impact-section__intro">
-          <h2>A growing community across Ontario</h2>
-          <p>Students have reached new opportunities in business, finance, and economics through JEC Ontario’s student-led work.</p>
+        <div className="page-wrap home-impact-section__inner">
+          <p>JEC Ontario is expanding access to business, finance, and economic education across the province.</p>
+          <ActionLink to="/about">Learn about our work</ActionLink>
         </div>
-        <ImpactBand />
       </section>
 
       <section className="home-events-section page-wrap">
@@ -73,7 +69,7 @@ export default function Home() {
       <section className="home-press-section">
         <div className="page-wrap home-press-section__inner">
           <div className="home-press-section__title">
-            <h2>JEC <em>Press</em></h2>
+            <h2>JEC <span>Press</span></h2>
           </div>
           <div className="home-press-section__copy">
             <p>Student-led research and writing on current events, economic developments, financial trends, and global issues.</p>
@@ -86,8 +82,8 @@ export default function Home() {
         <h2>Find your place in the conversation.</h2>
         <p>Explore an initiative, attend an event, or meet the students building JEC Ontario.</p>
         <div className="home-closing__actions">
-          <Link to="/about#initiatives" className="button button--light">Explore initiatives</Link>
-          <Link to="/team" className="text-link text-link--light">Meet the team</Link>
+          <Link to="/contact" className="button button--blue">Get involved</Link>
+          <Link to="/team" className="text-link">Meet the team</Link>
         </div>
       </section>
     </>

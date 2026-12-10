@@ -8,6 +8,7 @@ import Events from "./pages/Events";
 import Sponsors from "./pages/Sponsors";
 import Press from "./pages/Press";
 import Contact from "./pages/Contact";
+import NotFound from "./pages/NotFound";
 
 export default function App() {
   return (
@@ -20,7 +21,7 @@ export default function App() {
         <Route path="/sponsors" element={<Sponsors />} />
         <Route path="/press" element={<Press />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="*" element={<Home />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </SiteLayout>
   );

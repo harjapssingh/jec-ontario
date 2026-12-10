@@ -53,7 +53,15 @@ export default function Press() {
           <h2>Topics we explore</h2>
           <ul className="press-topics">
             {pressTopics.map((topic) => (
-              <li key={topic}>{topic.split(" ").map((word) => <span key={word}>{word}</span>)}</li>
+              <li key={topic}>
+                {topic.split(" ").map((word, index) => (
+                  <span key={index}>
+                    {index === 1
+                      ? word.charAt(0).toUpperCase() + word.slice(1)
+                      : word}
+                  </span>
+                ))}
+              </li>
             ))}
           </ul>
         </div>

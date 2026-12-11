@@ -301,9 +301,16 @@ p { max-width: 70ch; }
 .sponsor-tier { display: grid; grid-template-columns: 0.35fr 1fr 0.7fr; align-items: center; gap: 1rem; min-height: 8.3rem; padding-block: 1.2rem; border-bottom: 1px solid var(--line-light); }
 .sponsor-tier__order { color: var(--blue); font-size: 1rem; font-variant-numeric: tabular-nums; }
 .sponsor-tier h3 { margin: 0; font-size: clamp(2.4rem, 5vw, 4.6rem); }
-.sponsor-contact { display: flex; align-items: end; justify-content: space-between; gap: 2rem; padding-block: 3rem 5rem; border-top: 1px solid var(--line-light); }
-.sponsor-contact h2 { max-width: 13ch; margin-bottom: 0.7rem; }
-.sponsor-contact p { margin: 0; color: var(--muted); }
+.sponsor-interest { scroll-margin-top: 2rem; }
+.sponsor-interest .contact-section__context h2 { max-width: 12ch; }
+.sponsorship-prospectus-link { margin-top: 0.4rem; }
+.form-field--radio { min-width: 0; margin: 0; padding: 0; border: 0; }
+.form-field--radio legend { margin-bottom: 0.45rem; padding: 0; font-weight: 650; }
+.sponsorship-tier-options { display: grid; justify-items: start; gap: 0.15rem; }
+.sponsorship-tier-option { min-height: 2.65rem; display: flex; align-items: center; gap: 0.65rem; font-weight: 500 !important; cursor: pointer; }
+.sponsorship-tier-option input[type="radio"] { width: 1.1rem; min-width: 1.1rem; height: 1.1rem; min-height: 1.1rem; flex: 0 0 1.1rem; margin: 0; padding: 0; accent-color: var(--blue); appearance: auto; border: 0; border-radius: 50%; }
+:root[data-theme="dark"] .sponsorship-tier-option { color: var(--body); }
+:root[data-theme="dark"] .sponsorship-tier-option input { accent-color: var(--sky); }
 
 /* JEC Press */
 .press-story { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(2rem, 8vw, 8rem); padding-block: clamp(4rem, 8vw, 7.3rem); }
@@ -321,8 +328,6 @@ p { max-width: 70ch; }
 .contact-section { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(3rem, 9vw, 8.5rem); padding-block: clamp(4rem, 8vw, 7rem); }
 .contact-section__context h2 { max-width: 8ch; margin-bottom: 1rem; }
 .contact-section__context > p { color: var(--muted); font-size: 1.08rem; }
-.contact-context-note { display: grid; grid-template-columns: 3.3rem 1fr; align-items: start; gap: 1rem; margin-top: 2.5rem; padding-top: 1.3rem; border-top: 1px solid var(--line-light); }
-.contact-context-note p { margin: 0; color: var(--muted); font-size: 0.96rem; }
 .contact-form { display: grid; gap: 1.2rem; }
 .form-field { display: grid; gap: 0.45rem; }
 .form-field label { font-weight: 650; }
@@ -433,9 +438,6 @@ p { max-width: 70ch; }
 :root[data-theme="dark"] .event-story--social .event-story__title > p { color: var(--sky); }
 .sponsor-tier { grid-template-columns: 0.2fr 1fr auto; }
 .press-topics li { color: var(--sky); font-family: "League Spartan", "Sarala", sans-serif; font-size: clamp(1.45rem, 2.5vw, 2rem); font-weight: 600; }
-.contact-context-note { display: block; }
-.contact-context-note h3 { margin-bottom: 0.4rem; font-size: 1.25rem; }
-.contact-context-note p { font-size: 1rem; }
 .form-required-note { margin: 0; color: var(--muted); font-size: 1rem; }
 .form-required-note span, .form-field label span { color: var(--blue); font-weight: 700; }
 :root[data-theme="dark"] .form-required-note span,
@@ -533,7 +535,6 @@ p { max-width: 70ch; }
   .event-story:first-child { padding-top: 0.4rem; }
   .event-story--featured .event-story__title { min-height: 15rem; }
   .event-story--social .event-story__title { min-height: 12rem; }
-  .sponsor-contact { align-items: flex-start; flex-direction: column; }
   .press-topics { grid-template-columns: repeat(2,1fr); }
   .contact-section { grid-template-columns: 1fr; gap: 2.4rem; }
   .contact-section__context h2 { max-width: 12ch; }

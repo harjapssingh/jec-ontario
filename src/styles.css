@@ -321,7 +321,7 @@ p { max-width: 70ch; }
 .press-topics-section { padding-block: clamp(3.5rem, 7vw, 6rem); color: var(--white); background: var(--navy); }
 .press-topics-section h2 { margin-bottom: 2.3rem; }
 .press-topics { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem 2rem; margin: 0; padding: 0; list-style: none; }
-.press-topics li {min-height: 5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; text-transform: capitalize; color: var(--sky); font-family: "Quincy", Georgia, serif; font-size: clamp(1.4rem, 2.6vw, 2.25rem); border-top: 1px solid var(--line-dark); }
+.press-topics li {min-height: 5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-top: 0.6rem; text-align: center; text-transform: capitalize; color: var(--sky); font-family: "Quincy", Georgia, serif; font-size: clamp(1.4rem, 2.6vw, 2.25rem); border-top: 1px solid var(--line-dark); }
 .press-topics li span { display: block; }
 
 /* Contact */

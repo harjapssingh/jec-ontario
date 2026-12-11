@@ -10,7 +10,7 @@ export default function Home() {
         <div className="home-hero__content page-wrap">
           <div className="home-hero__copy">
             <h1 id="home-title"><span className="home-hero__title-jec">JEC</span> <span className="home-hero__ontario">Ontario</span></h1>
-            <p className="home-hero__tagline">Equal opportunity through financial literacy.</p>
+            <p className="home-hero__tagline">Equal opportunity through financial literacy. 💙</p>
             <div className="home-hero__actions">
               <Link to="/about#initiatives" className="button button--blue">Explore initiatives</Link>
               <Link to="/events" className="text-link text-link--light">See our events</Link>
